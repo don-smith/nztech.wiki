@@ -1,10 +1,12 @@
+Hi there
+
 :sunflower:
 
-Hi, this wiki is where I've decided to organise my thoughts about my primary focus for 2019. What might that be, you might rightfully ask?
+This wiki is where I've decided to organise my thoughts about my primary focus for 2019. What might that be, you might rightfully ask?
 
 I aim to **identify and create conversations around the highest priority needs concerning software delivery in New Zealand**. Why? Because, after living here for the past 7 years, I am convinced _New Zealand has a wealth of latent talent and, if nurtured, can enable technology to be the country's #1 export_.
 
-But for that to happen, a number of issues need to be addressed first. I have an opinion about what some of these are, but rather than just focus on them, I'd rather start with hearing from others what _they_ think the highest priority changes need to be. Then I'd like to create the opportunity for a conversation, with the right people in the room, about how best to catalyse these changes.
+But for that to happen, a number of issues need to be addressed first. [I have an opinion](dons-opinion) about what some of these are, but rather than just focus on them, I'd rather start with hearing from others what _they_ think the highest priority changes need to be. Then I'd like to create the opportunity for a conversation, with the right people in the room, about how best to catalyse these changes.
 
 ## The plan
 
