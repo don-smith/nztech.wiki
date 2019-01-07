@@ -1,2 +1,2 @@
 * [Home](home)
-* [Don's opinion](Don's-opinion)
+* [Initial opportunities](Initial-opportunities)
